@@ -17,17 +17,10 @@
 {% block beforeContent %}
 {{ govukBreadcrumbs({
 items: [
-{
-text: "Home",
-href: "#"
-},
-{
-text: "Section",
-href: "#"
-},
-{
-text: "Subsection"
-}
+{ text: "Home", href: "https://www.gov.uk" },
+{ text: "Environment", href: "https://www.gov.uk/environment" },
+{ text: "Food and farming", href: "https://www.gov.uk/environment/food-and-farming" },
+{ text: "Keeping farmed animals", href: "https://www.gov.uk/browse/animal-health-and-welfare/keeping-farm-animals" }
 ]
 }) }}
 {% endblock %}
@@ -111,7 +104,7 @@ text: "Subsection"
       you'll need to report it in a different way.
     </p>
 
-    <h2 class="govuk-heading-m">Before you start</h2>
+    <h2 class="govuk-heading-m" id="before-you-start">Before you start</h2>
     <p class="govuk-body">
       To use this service you need a County Parish Holding (CPH) number.
     </p>
@@ -121,7 +114,7 @@ text: "Subsection"
         first</a>. When you're set up, you can create your account.
     </p>
 
-    <h2 class="govuk-heading-m">Sign in or create your account</h2>
+    <h2 class="govuk-heading-m" id="sign-in">Sign in or create your account</h2>
     <p class="govuk-body">
       You'll need an account to use this service. If you do not have one, you can create one when you start.
     </p>
@@ -132,7 +125,7 @@ text: "Subsection"
     isStartButton: true
     }) }}
 
-    <h2 class="govuk-heading-m">Other ways to report</h2>
+    <h2 class="govuk-heading-m" id="other-ways-to-report">Other ways to report</h2>
     <p class="govuk-body">
       You can also report a birth, movement or death by phone or post, or using farm software. The rules and deadlines
       are different for each task.
@@ -148,7 +141,7 @@ text: "Subsection"
       </li>
     </ul>
 
-    <h2 class="govuk-heading-m">Get help with this service</h2>
+    <h2 class="govuk-heading-m" id="get-help">Get help with this service</h2>
     <p class="govuk-body">
       If you need help using this service, contact the <a class="govuk-link"
         href="https://www.gov.uk/government/organisations/british-cattle-movement-service">British Cattle Movement
@@ -167,12 +160,13 @@ text: "Subsection"
 
       <div>
         <p class="govuk-body govuk-!-margin-bottom-4">
-          Email: <a class="govuk-link" href="mailto:enquiries@environment-agency.gov.uk">bcmsenquiries@rpa.gov.uk</a>
+          Email: <a class="govuk-link" href="mailto:bcmsenquiries@rpa.gov.uk">bcmsenquiries@rpa.gov.uk</a>
         </p>
 
         <p class="govuk-body govuk-!-margin-bottom-4">
-          <a class="govuk-body govuk-!-font-weight-bold"
-            href="https://british-cattle-movement-guidance.service.gov.uk/">Use BCMS webchat (English only)</a>
+          <a class="govuk-link govuk-!-font-weight-bold"
+            href="https://british-cattle-movement-guidance.service.gov.uk/">Use
+            BCMS webchat (English only)</a>
         </p>
       </div>
 
@@ -221,7 +215,7 @@ text: "Subsection"
 
     {# 7. Back to Top Link #}
     {{ govukPublishingBackToTop({
-    href: "#main-content",
+    href: "#contents",
     text: "Contents"
     }) }}
 
@@ -283,7 +277,6 @@ text: "Subsection"
     </aside>
   </div>
 
-</div>
 </div>
 
 {% endblock %}
