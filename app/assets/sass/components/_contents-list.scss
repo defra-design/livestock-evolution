@@ -45,6 +45,7 @@
     text-underline-offset: .1578em;
 
     &:hover {
+      text-decoration: underline;
       text-decoration-thickness: max(3px, .1875rem, .12em);
     }
   }
